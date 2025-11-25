@@ -1,0 +1,23 @@
+{
+  "name": "valorant-controlled-lfg-bot",
+  "version": "1.0.0",
+  "description": "Kurucu kontrollü Valorant Takım Arama (LFG) Botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js" 
+  },
+  "keywords": [
+    "discord",
+    "valorant",
+    "lfg",
+    "bot",
+    "npm" 
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.17.1",
+    "dotenv": "^16.4.5"
+  }
+}
